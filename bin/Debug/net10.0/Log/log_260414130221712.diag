@@ -1,0 +1,83 @@
+2026-04-14T13:02:21.7218079+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.0.2+88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede
+2026-04-14T13:02:21.7358627+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-14T13:02:21.7367263+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-14T13:02:21.7367306+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 13:02:21.697
+2026-04-14T13:02:21.7368055+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 42228
+2026-04-14T13:02:21.7368337+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.5
+2026-04-14T13:02:21.7368496+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.5\System.Private.CoreLib.dll
+2026-04-14T13:02:21.7368579+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-14T13:02:21.7369560+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\bin\Debug\net10.0\FLK_TFOMS.TESTS.dll
+2026-04-14T13:02:21.7371078+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\bin\Debug\net10.0\Log --results-directory C:\Users\asurvk\source\repos\FLK_TFOMS\TestResults --client-port 50074'
+2026-04-14T13:02:21.7378441+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-14T13:02:21.7642256+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-14T13:02:21.7951862+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-14T13:02:22.2207577+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-14T13:02:22.2316583+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.5)
+2026-04-14T13:02:22.2925693+00:00 xUnit.net INFORMATION   Discovering: FLK_TFOMS.TESTS
+2026-04-14T13:02:22.3813824+00:00 xUnit.net INFORMATION   Discovered:  FLK_TFOMS.TESTS
+2026-04-14T13:02:22.4121476+00:00 xUnit.net INFORMATION   Starting:    FLK_TFOMS.TESTS
+2026-04-14T13:02:23.5545935+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(codeSh: "gemop0") [FAIL]
+2026-04-14T13:02:23.5551478+00:00 xUnit.net INFORMATION       Assert.Single() Failure: The collection contained 2 items
+2026-04-14T13:02:23.5551579+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 21 года на дату начал"···, CONT_ER = "gemop0", ID_PAC = "PAC-001", IDCASE = 100001, ··· }, Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 18 года на дату начал"···, CONT_ER = "gemop0", ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-14T13:02:23.5556068+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5566862+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(50,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(String codeSh)
+2026-04-14T13:02:23.5567066+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-14T13:02:23.5567144+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+2026-04-14T13:02:23.5665295+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(codeSh: "") [FAIL]
+2026-04-14T13:02:23.5665632+00:00 xUnit.net INFORMATION       System.ArgumentOutOfRangeException : Index and length must refer to a location within the string. (Parameter 'length')
+2026-04-14T13:02:23.5665934+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5666080+00:00 xUnit.net INFORMATION            at System.String.ThrowSubstringArgumentOutOfRange(Int32 startIndex, Int32 length)
+2026-04-14T13:02:23.5666120+00:00 xUnit.net INFORMATION            at System.String.Substring(Int32 startIndex, Int32 length)
+2026-04-14T13:02:23.5666362+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS\FLK\Q15\E006F\C0658CodeShVz.cs(43,0): at FLK_TFOMS.FLK.Q15.E006F.C0658CodeShVz.Run(Sluch sluch, KsgKsDs ksgKsDs)
+2026-04-14T13:02:23.5666454+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(48,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(String codeSh)
+2026-04-14T13:02:23.5666735+00:00 xUnit.net INFORMATION            at InvokeStub_C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(Object, Span`1)
+2026-04-14T13:02:23.5666808+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+2026-04-14T13:02:23.5719353+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(codeSh: null) [FAIL]
+2026-04-14T13:02:23.5719746+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-04-14T13:02:23.5719832+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5720077+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS\FLK\Q15\E006F\C0658CodeShVz.cs(43,0): at FLK_TFOMS.FLK.Q15.E006F.C0658CodeShVz.Run(Sluch sluch, KsgKsDs ksgKsDs)
+2026-04-14T13:02:23.5720188+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(48,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(String codeSh)
+2026-04-14T13:02:23.5720271+00:00 xUnit.net INFORMATION            at InvokeStub_C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(Object, Span`1)
+2026-04-14T13:02:23.5720343+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+2026-04-14T13:02:23.5730970+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(codeSh: "gemop30") [FAIL]
+2026-04-14T13:02:23.5731162+00:00 xUnit.net INFORMATION       Assert.Single() Failure: The collection contained 2 items
+2026-04-14T13:02:23.5731225+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 21 года на дату начал"···, CONT_ER = "gemop30", ID_PAC = "PAC-001", IDCASE = 100001, ··· }, Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 18 года на дату начал"···, CONT_ER = "gemop30", ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-14T13:02:23.5731416+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5731611+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(50,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(String codeSh)
+2026-04-14T13:02:23.5731683+00:00 xUnit.net INFORMATION            at InvokeStub_C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(Object, Span`1)
+2026-04-14T13:02:23.5731798+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+2026-04-14T13:02:23.5736533+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(codeSh: "gemop99") [FAIL]
+2026-04-14T13:02:23.5736646+00:00 xUnit.net INFORMATION       Assert.Single() Failure: The collection contained 2 items
+2026-04-14T13:02:23.5736670+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 21 года на дату начал"···, CONT_ER = "gemop99", ID_PAC = "PAC-001", IDCASE = 100001, ··· }, Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 18 года на дату начал"···, CONT_ER = "gemop99", ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-14T13:02:23.5736724+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5736885+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(50,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(String codeSh)
+2026-04-14T13:02:23.5736943+00:00 xUnit.net INFORMATION            at InvokeStub_C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(Object, Span`1)
+2026-04-14T13:02:23.5737012+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+2026-04-14T13:02:23.5744117+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(codeSh: "gemop") [FAIL]
+2026-04-14T13:02:23.5744288+00:00 xUnit.net INFORMATION       System.FormatException : The input string '' was not in a correct format.
+2026-04-14T13:02:23.5744450+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5744536+00:00 xUnit.net INFORMATION            at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)
+2026-04-14T13:02:23.5744586+00:00 xUnit.net INFORMATION            at System.Int32.Parse(String s)
+2026-04-14T13:02:23.5744717+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS\FLK\Q15\E006F\C0658CodeShVz.cs(43,0): at FLK_TFOMS.FLK.Q15.E006F.C0658CodeShVz.Run(Sluch sluch, KsgKsDs ksgKsDs)
+2026-04-14T13:02:23.5744810+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(48,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(String codeSh)
+2026-04-14T13:02:23.5744867+00:00 xUnit.net INFORMATION            at InvokeStub_C0658CodeShVzTests.Run_WhenAge21AndInvalidCodeSh_ReturnsSingleError(Object, Span`1)
+2026-04-14T13:02:23.5744935+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+2026-04-14T13:02:23.5762076+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndValidCodeSh_ReturnsEmpty(codeSh: "gem") [FAIL]
+2026-04-14T13:02:23.5762305+00:00 xUnit.net INFORMATION       System.ArgumentOutOfRangeException : Index and length must refer to a location within the string. (Parameter 'length')
+2026-04-14T13:02:23.5762363+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5762475+00:00 xUnit.net INFORMATION            at System.String.ThrowSubstringArgumentOutOfRange(Int32 startIndex, Int32 length)
+2026-04-14T13:02:23.5762510+00:00 xUnit.net INFORMATION            at System.String.Substring(Int32 startIndex, Int32 length)
+2026-04-14T13:02:23.5762628+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS\FLK\Q15\E006F\C0658CodeShVz.cs(43,0): at FLK_TFOMS.FLK.Q15.E006F.C0658CodeShVz.Run(Sluch sluch, KsgKsDs ksgKsDs)
+2026-04-14T13:02:23.5762722+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(25,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndValidCodeSh_ReturnsEmpty(String codeSh)
+2026-04-14T13:02:23.5762768+00:00 xUnit.net INFORMATION            at InvokeStub_C0658CodeShVzTests.Run_WhenAge21AndValidCodeSh_ReturnsEmpty(Object, Span`1)
+2026-04-14T13:02:23.5762833+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+2026-04-14T13:02:23.5780133+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndNoScheme_ReturnsSingleError [FAIL]
+2026-04-14T13:02:23.5780419+00:00 xUnit.net INFORMATION       Assert.Single() Failure: The collection contained 2 items
+2026-04-14T13:02:23.5780447+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "ONK_USL", COMMENT = "Cхема отсутствует. Возраст 25больше или равен 21 г"···, CONT_ER = null, ID_PAC = "PAC-001", IDCASE = 100001, ··· }, Flk { BAS_EL = "ONK_USL", COMMENT = "Cхема отсутствует.Возраст 25  больше или равен 18 "···, CONT_ER = null, ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-14T13:02:23.5780518+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T13:02:23.5780681+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(71,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndNoScheme_ReturnsSingleError()
+2026-04-14T13:02:23.5780736+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-14T13:02:23.5780784+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-14T13:02:23.6109214+00:00 xUnit.net INFORMATION   Finished:    FLK_TFOMS.TESTS (ID = '9aee5af959f30fbd24d0cfb8019b836797b2ce30fef5a9d1e81bc1eaf3c43b7e')
+2026-04-14T13:02:23.6193028+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-14T13:02:23.6246042+00:00 xUnit.net INFORMATION    FLK_TFOMS.TESTS  Total: 15, Errors: 0, Failed: 8, Skipped: 0, Not Run: 0, Time: 1,208s

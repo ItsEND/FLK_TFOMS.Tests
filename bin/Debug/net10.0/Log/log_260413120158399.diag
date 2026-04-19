@@ -1,0 +1,21 @@
+2026-04-13T12:01:58.4894407+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.0.2+88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede
+2026-04-13T12:01:58.5245294+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-13T12:01:58.5273459+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-13T12:01:58.5273552+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 12:01:58.363
+2026-04-13T12:01:58.5274456+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 8980
+2026-04-13T12:01:58.5274758+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.5
+2026-04-13T12:01:58.5274923+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.5\System.Private.CoreLib.dll
+2026-04-13T12:01:58.5275011+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-13T12:01:58.5275729+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\bin\Debug\net10.0\FLK_TFOMS.TESTS.dll
+2026-04-13T12:01:58.5278834+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\bin\Debug\net10.0\Log --results-directory C:\Users\asurvk\source\repos\FLK_TFOMS\TestResults --client-port 59132'
+2026-04-13T12:01:58.5287915+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-13T12:01:58.5768950+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-13T12:01:58.6788967+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-13T12:01:59.0923342+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-13T12:01:59.1055420+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.5)
+2026-04-13T12:01:59.1926391+00:00 xUnit.net INFORMATION   Discovering: FLK_TFOMS.TESTS
+2026-04-13T12:01:59.2771358+00:00 xUnit.net INFORMATION   Discovered:  FLK_TFOMS.TESTS
+2026-04-13T12:01:59.4367209+00:00 xUnit.net INFORMATION   Starting:    FLK_TFOMS.TESTS
+2026-04-13T12:02:00.9842995+00:00 xUnit.net INFORMATION   Finished:    FLK_TFOMS.TESTS (ID = '9aee5af959f30fbd24d0cfb8019b836797b2ce30fef5a9d1e81bc1eaf3c43b7e')
+2026-04-13T12:02:00.9904539+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-13T12:02:00.9955126+00:00 xUnit.net INFORMATION    FLK_TFOMS.TESTS  Total: 4, Errors: 0, Failed: 0, Skipped: 0, Not Run: 0, Time: 1,554s

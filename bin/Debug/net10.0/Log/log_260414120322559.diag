@@ -1,0 +1,35 @@
+2026-04-14T12:03:22.5698380+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.0.2+88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede
+2026-04-14T12:03:22.5862980+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-14T12:03:22.5874189+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-14T12:03:22.5874346+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 12:03:22.527
+2026-04-14T12:03:22.5875428+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 50236
+2026-04-14T12:03:22.5875924+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.5
+2026-04-14T12:03:22.5876149+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.5\System.Private.CoreLib.dll
+2026-04-14T12:03:22.5876340+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-14T12:03:22.5877056+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\bin\Debug\net10.0\FLK_TFOMS.TESTS.dll
+2026-04-14T12:03:22.5878774+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\bin\Debug\net10.0\Log --results-directory C:\Users\asurvk\source\repos\FLK_TFOMS\TestResults --client-port 57974'
+2026-04-14T12:03:22.5887460+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-14T12:03:22.6291690+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-14T12:03:22.6480846+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-14T12:03:22.9561842+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-14T12:03:22.9711088+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.5)
+2026-04-14T12:03:23.0381424+00:00 xUnit.net INFORMATION   Discovering: FLK_TFOMS.TESTS
+2026-04-14T12:03:23.0966643+00:00 xUnit.net INFORMATION   Discovered:  FLK_TFOMS.TESTS
+2026-04-14T12:03:23.1268700+00:00 xUnit.net INFORMATION   Starting:    FLK_TFOMS.TESTS
+2026-04-14T12:03:23.8916771+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndNotDs1AndUslTipAndGemop_ReturnEmpty [FAIL]
+2026-04-14T12:03:23.8921249+00:00 xUnit.net INFORMATION       Assert.Single() Failure: The collection contained 2 items
+2026-04-14T12:03:23.8921362+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "ONK_USL", COMMENT = "Cхема отсутствует. Возраст 25больше или равен 21 г"···, CONT_ER = null, ID_PAC = "PAC-001", IDCASE = 100001, ··· }, Flk { BAS_EL = "ONK_USL", COMMENT = "Cхема отсутствует.Возраст 25  больше или равен 18 "···, CONT_ER = null, ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-14T12:03:23.8924982+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T12:03:23.8932824+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(199,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndNotDs1AndUslTipAndGemop_ReturnEmpty()
+2026-04-14T12:03:23.8932964+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-14T12:03:23.8933051+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-14T12:03:23.9005261+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndDs1AndUslTipAndNotGemop_ReturnError [FAIL]
+2026-04-14T12:03:23.9005641+00:00 xUnit.net INFORMATION       Assert.Single() Failure: The collection contained 2 items
+2026-04-14T12:03:23.9005675+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 21 года на дату начал"···, CONT_ER = "gemop99", ID_PAC = "PAC-001", IDCASE = 100001, ··· }, Flk { BAS_EL = "LEK_PR", COMMENT = "Возраст 25  больше или равен 18 года на дату начал"···, CONT_ER = "gemop99", ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-14T12:03:23.9005883+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-14T12:03:23.9006097+00:00 xUnit.net INFORMATION         C:\Users\asurvk\source\repos\FLK_TFOMS.TESTS\FlkTests\C0658CodeShVzTests.cs(134,0): at FLK_TFOMS.TESTS.FlkTests.C0658CodeShVzTests.Run_WhenAge21AndDs1AndUslTipAndNotGemop_ReturnError()
+2026-04-14T12:03:23.9006162+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-14T12:03:23.9006209+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-14T12:03:23.9202076+00:00 xUnit.net INFORMATION   Finished:    FLK_TFOMS.TESTS (ID = '9aee5af959f30fbd24d0cfb8019b836797b2ce30fef5a9d1e81bc1eaf3c43b7e')
+2026-04-14T12:03:23.9270245+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-14T12:03:23.9360719+00:00 xUnit.net INFORMATION    FLK_TFOMS.TESTS  Total: 3, Errors: 0, Failed: 2, Skipped: 0, Not Run: 0, Time: 0,794s
