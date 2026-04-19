@@ -1,0 +1,29 @@
+2026-04-19T17:22:13.7841560+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.0.2+88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede
+2026-04-19T17:22:13.7897096+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-19T17:22:13.7902629+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-19T17:22:13.7902663+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 17:22:13.764
+2026-04-19T17:22:13.7903173+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 23788
+2026-04-19T17:22:13.7903341+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.5
+2026-04-19T17:22:13.7903444+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.5\System.Private.CoreLib.dll
+2026-04-19T17:22:13.7903556+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-19T17:22:13.7904072+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\musta\source\repos\FLK_TFOMS.Tests\bin\Debug\net10.0\FLK_TFOMS.TESTS.dll
+2026-04-19T17:22:13.7905203+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\musta\source\repos\FLK_TFOMS.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\musta\source\repos\FLK_TFOMS\TestResults --client-port 56895'
+2026-04-19T17:22:13.7911665+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-19T17:22:13.8086693+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-19T17:22:13.8213931+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-19T17:22:14.0714615+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-19T17:22:14.0792070+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.5)
+2026-04-19T17:22:14.1112038+00:00 xUnit.net INFORMATION   Discovering: FLK_TFOMS.TESTS
+2026-04-19T17:22:14.1564968+00:00 xUnit.net INFORMATION   Discovered:  FLK_TFOMS.TESTS
+2026-04-19T17:22:14.1744791+00:00 xUnit.net INFORMATION   Starting:    FLK_TFOMS.TESTS
+2026-04-19T17:23:01.5359950+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenBDiagCodeDoesNotMatchDictionary_ReturnsError [FAIL]
+2026-04-19T17:23:01.5362945+00:00 xUnit.net INFORMATION       Assert.Contains() Failure: Sub-string not found
+2026-04-19T17:23:01.5363026+00:00 xUnit.net INFORMATION       String:    "Идентификатор лекарственного препарата 002474 треб"···
+2026-04-19T17:23:01.5363040+00:00 xUnit.net INFORMATION       Not found: "не соответствует коду диагностического показателя"
+2026-04-19T17:23:01.5365415+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-19T17:23:01.5371517+00:00 xUnit.net INFORMATION         C:\Users\musta\source\repos\FLK_TFOMS.Tests\FlkTests\M0075CheckTargetRegnumDiagCodeTests.cs(228,0): at FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenBDiagCodeDoesNotMatchDictionary_ReturnsError()
+2026-04-19T17:23:01.5371623+00:00 xUnit.net INFORMATION            at InvokeStub_M0075CheckTargetRegnumDiagCodeTests.Run_WhenBDiagCodeDoesNotMatchDictionary_ReturnsError(Object, Object, IntPtr*)
+2026-04-19T17:23:01.5371694+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-19T17:23:01.5475734+00:00 xUnit.net INFORMATION   Finished:    FLK_TFOMS.TESTS (ID = '6b041c60a5323c8f4122f9126ec86577d04f28f025a39c514e626668fc884b2a')
+2026-04-19T17:23:01.5517500+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-19T17:23:01.5549558+00:00 xUnit.net INFORMATION    FLK_TFOMS.TESTS  Total: 1, Errors: 0, Failed: 1, Skipped: 0, Not Run: 0, Time: 47,376s

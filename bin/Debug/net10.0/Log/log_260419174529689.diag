@@ -1,0 +1,44 @@
+2026-04-19T17:45:29.6937142+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.0.2+88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede
+2026-04-19T17:45:29.6991825+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-19T17:45:29.6997111+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-19T17:45:29.6997148+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 17:45:29.681
+2026-04-19T17:45:29.6997561+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 56796
+2026-04-19T17:45:29.6997711+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.5
+2026-04-19T17:45:29.6997792+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.5\System.Private.CoreLib.dll
+2026-04-19T17:45:29.6997834+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-19T17:45:29.6998329+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\musta\source\repos\FLK_TFOMS.Tests\bin\Debug\net10.0\FLK_TFOMS.TESTS.dll
+2026-04-19T17:45:29.6999163+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\musta\source\repos\FLK_TFOMS.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\musta\source\repos\FLK_TFOMS\TestResults --client-port 59507'
+2026-04-19T17:45:29.7004004+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-19T17:45:29.7123616+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-19T17:45:29.7206352+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-19T17:45:29.8522014+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-19T17:45:29.8584142+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.5)
+2026-04-19T17:45:29.8859563+00:00 xUnit.net INFORMATION   Discovering: FLK_TFOMS.TESTS
+2026-04-19T17:45:29.9259220+00:00 xUnit.net INFORMATION   Discovered:  FLK_TFOMS.TESTS
+2026-04-19T17:45:29.9395226+00:00 xUnit.net INFORMATION   Starting:    FLK_TFOMS.TESTS
+2026-04-19T17:45:30.2219741+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenBDiagCodeDoesNotMatchDictionary_ReturnsError [FAIL]
+2026-04-19T17:45:30.2222875+00:00 xUnit.net INFORMATION       Assert.Contains() Failure: Sub-string not found
+2026-04-19T17:45:30.2222971+00:00 xUnit.net INFORMATION       String:    "Идентификатор лекарственного препарата 002474 треб"···
+2026-04-19T17:45:30.2222977+00:00 xUnit.net INFORMATION       Not found: "не соответствует коду диагностического показателя"
+2026-04-19T17:45:30.2225326+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-19T17:45:30.2230448+00:00 xUnit.net INFORMATION         C:\Users\musta\source\repos\FLK_TFOMS.Tests\FlkTests\M0075CheckTargetRegnumDiagCodeTests.cs(229,0): at FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenBDiagCodeDoesNotMatchDictionary_ReturnsError()
+2026-04-19T17:45:30.2230561+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-19T17:45:30.2230606+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-19T17:45:30.2281544+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenRegnumNotInDictionary_ReturnsEmpty [FAIL]
+2026-04-19T17:45:30.2281655+00:00 xUnit.net INFORMATION       Assert.Contains() Failure: Sub-string not found
+2026-04-19T17:45:30.2281661+00:00 xUnit.net INFORMATION       String:    "Идентификатор лекарственного препарата 999999 не с"···
+2026-04-19T17:45:30.2281675+00:00 xUnit.net INFORMATION       Not found: "отсутствует в справочнике RegnumDiagCode"
+2026-04-19T17:45:30.2281726+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-19T17:45:30.2282054+00:00 xUnit.net INFORMATION         C:\Users\musta\source\repos\FLK_TFOMS.Tests\FlkTests\M0075CheckTargetRegnumDiagCodeTests.cs(369,0): at FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenRegnumNotInDictionary_ReturnsEmpty()
+2026-04-19T17:45:30.2282180+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-19T17:45:30.2282212+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-19T17:45:30.2325285+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenDiagTipIsNot2_ReturnsError(ds: "C50", diagCode: 2, diagTip: 1, regNum: "002474") [FAIL]
+2026-04-19T17:45:30.2325361+00:00 xUnit.net INFORMATION       Assert.Contains() Failure: Filter not matched in collection
+2026-04-19T17:45:30.2325370+00:00 xUnit.net INFORMATION       Collection: [Flk { BAS_EL = "LEK_PR", COMMENT = "Для лекарственного препарата 002474 ожидается B_DI"···, CONT_ER = "002474", ID_PAC = "PAC-001", IDCASE = 100001, ··· }]
+2026-04-19T17:45:30.2325414+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-19T17:45:30.2325485+00:00 xUnit.net INFORMATION         C:\Users\musta\source\repos\FLK_TFOMS.Tests\FlkTests\M0075CheckTargetRegnumDiagCodeTests.cs(411,0): at FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenDiagTipIsNot2_ReturnsError(String ds, Int32 diagCode, Int32 diagTip, String regNum)
+2026-04-19T17:45:30.2325561+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-19T17:45:30.2325604+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+2026-04-19T17:45:30.2417451+00:00 xUnit.net INFORMATION   Finished:    FLK_TFOMS.TESTS (ID = '6b041c60a5323c8f4122f9126ec86577d04f28f025a39c514e626668fc884b2a')
+2026-04-19T17:45:30.2442043+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-19T17:45:30.2474189+00:00 xUnit.net INFORMATION    FLK_TFOMS.TESTS  Total: 10, Errors: 0, Failed: 3, Skipped: 0, Not Run: 0, Time: 0,305s

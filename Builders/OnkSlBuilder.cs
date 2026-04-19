@@ -1,6 +1,6 @@
-﻿using MIS.Model.Med;
+﻿using FLK_TFOMS.TESTS.Builders;
+using MIS.Model.Med;
 using MIS.Model.Med.ValueObjects;
-using FLK_TFOMS.TESTS.Builders;
 
 namespace FLK_TFOMS.Tests.Builders;
 
@@ -96,13 +96,26 @@ public sealed class OnkSlBuilder
 
     public OnkSlBuilder WithBdiags(params Bdiag[] bdiags)
     {
-        _onkSl.Bdiags = bdiags is { Length: > 0 } ? new List<Bdiag>(bdiags) : null;
+        _onkSl.Bdiags = bdiags is { Length: > 0 }
+            ? [.. bdiags]
+            : null;
+
+        return this;
+    }
+
+    public OnkSlBuilder AddBdiag(BdiagBuilder builder) => AddBdiag(builder.Build());
+
+    public OnkSlBuilder AddBdiag(Bdiag bdiag)
+    {
+        var items = _onkSl.Bdiags ?? [];
+        items.Add(bdiag);
+        _onkSl.Bdiags = items;
         return this;
     }
 
     public OnkSlBuilder WithBprots(params Bprot[] bprots)
     {
-        _onkSl.Bprots = bprots is { Length: > 0 } ? new List<Bprot>(bprots) : null;
+        _onkSl.Bprots = bprots is { Length: > 0 } ? [.. bprots] : null;
         return this;
     }
 
@@ -115,6 +128,8 @@ public sealed class OnkSlBuilder
         onkUsl.OnkSlId = _onkSl.Id;
         return this;
     }
+
+    public OnkSlBuilder AddBDiag(BDiagBuilder builder) => AddBDiag(builder.Build());
 
     public OnkSlBuilder AddBDiag(BDiag bDiag)
     {

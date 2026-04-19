@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS.TESTS\\FLK_TFOMS.TESTS.csproj": {}
+    "C:\\Users\\musta\\source\\repos\\FLK_TFOMS.Tests\\FLK_TFOMS.TESTS.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS.TESTS\\FLK_TFOMS.TESTS.csproj": {
+    "C:\\Users\\musta\\source\\repos\\FLK_TFOMS.Tests\\FLK_TFOMS.TESTS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS.TESTS\\FLK_TFOMS.TESTS.csproj",
+        "projectUniqueName": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS.Tests\\FLK_TFOMS.TESTS.csproj",
         "projectName": "FLK_TFOMS.TESTS",
-        "projectPath": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS.TESTS\\FLK_TFOMS.TESTS.csproj",
-        "packagesPath": "C:\\Users\\asurvk\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS.TESTS\\obj\\",
+        "projectPath": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS.Tests\\FLK_TFOMS.TESTS.csproj",
+        "packagesPath": "C:\\Users\\musta\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\asurvk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\musta\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -31,17 +31,16 @@
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj": {
-                "projectPath": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj"
+              "C:\\Users\\musta\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj": {
+                "projectPath": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj"
               },
-              "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj": {
-                "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj"
+              "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj": {
+                "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj"
               },
-              "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
-                "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj"
+              "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
+                "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj"
               }
             }
           }
@@ -56,11 +55,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "xunit.v3.mtp-v2": {
@@ -84,7 +82,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300-preview.0.26177.108/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -362,20 +360,20 @@
         }
       }
     },
-    "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj": {
+    "C:\\Users\\musta\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj",
+        "projectUniqueName": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj",
         "projectName": "FLK_TFOMS",
-        "projectPath": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj",
-        "packagesPath": "C:\\Users\\asurvk\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asurvk\\source\\repos\\FLK_TFOMS\\obj\\",
+        "projectPath": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS\\FLK_TFOMS.csproj",
+        "packagesPath": "C:\\Users\\musta\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\musta\\source\\repos\\FLK_TFOMS\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\asurvk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\musta\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -389,14 +387,13 @@
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj": {
-                "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj"
+              "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj": {
+                "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj"
               },
-              "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
-                "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj"
+              "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
+                "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj"
               }
             }
           }
@@ -411,11 +408,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore.Design": {
@@ -453,7 +449,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300-preview.0.26177.108/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -731,20 +727,20 @@
         }
       }
     },
-    "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj": {
+    "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj",
+        "projectUniqueName": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj",
         "projectName": "MIS.DataAccess",
-        "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj",
-        "packagesPath": "C:\\Users\\asurvk\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.DataAccess\\obj\\",
+        "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\MIS.DataAccess.csproj",
+        "packagesPath": "C:\\Users\\musta\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.DataAccess\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\asurvk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\musta\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -758,11 +754,10 @@
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
-                "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj"
+              "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
+                "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj"
               }
             }
           }
@@ -777,11 +772,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "BouncyCastle.Cryptography": {
@@ -871,7 +865,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300-preview.0.26177.108/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1149,20 +1143,20 @@
         }
       }
     },
-    "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
+    "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj",
+        "projectUniqueName": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj",
         "projectName": "MIS.Model",
-        "projectPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj",
-        "packagesPath": "C:\\Users\\asurvk\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asurvk\\source\\repos\\MIS\\MIS.Model\\obj\\",
+        "projectPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\MIS.Model.csproj",
+        "packagesPath": "C:\\Users\\musta\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\musta\\source\\repos\\MIS\\MIS.Model\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\asurvk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\musta\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1176,7 +1170,6 @@
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -1191,11 +1184,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "BouncyCastle.Cryptography": {
@@ -1277,7 +1269,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300-preview.0.26177.108/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -169,7 +169,7 @@ namespace FLK_TFOMS.TESTS.FlkTests
 
             sluch.TARIF = 555m;
             sluch.DET = 0;
-            
+
 
             var zak = new ZakSluchBuilder()
                 .WithFileName("A070001_26041")

@@ -1,0 +1,28 @@
+2026-04-19T17:06:15.5946396+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.0.2+88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede
+2026-04-19T17:06:15.6002487+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-19T17:06:15.6008302+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-19T17:06:15.6008359+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 17:06:15.582
+2026-04-19T17:06:15.6008870+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 55564
+2026-04-19T17:06:15.6009079+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.5
+2026-04-19T17:06:15.6009180+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.5\System.Private.CoreLib.dll
+2026-04-19T17:06:15.6009238+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-19T17:06:15.6009719+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\musta\source\repos\FLK_TFOMS.Tests\bin\Debug\net10.0\FLK_TFOMS.TESTS.dll
+2026-04-19T17:06:15.6010575+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\musta\source\repos\FLK_TFOMS.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\musta\source\repos\FLK_TFOMS\TestResults --client-port 55379'
+2026-04-19T17:06:15.6015366+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-19T17:06:15.6137953+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-19T17:06:15.6218687+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-19T17:06:15.7558999+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-19T17:06:15.7617688+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.5)
+2026-04-19T17:06:15.7879742+00:00 xUnit.net INFORMATION   Discovering: FLK_TFOMS.TESTS
+2026-04-19T17:06:15.8277013+00:00 xUnit.net INFORMATION   Discovered:  FLK_TFOMS.TESTS
+2026-04-19T17:06:15.8419153+00:00 xUnit.net INFORMATION   Starting:    FLK_TFOMS.TESTS
+2026-04-19T17:06:16.2835764+00:00 xUnit.net ERROR     FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenSecondRequiredBDiagMissing_ReturnsError [FAIL]
+2026-04-19T17:06:16.2838312+00:00 xUnit.net INFORMATION       Assert.Contains() Failure: Filter not matched in collection
+2026-04-19T17:06:16.2838378+00:00 xUnit.net INFORMATION       Collection: []
+2026-04-19T17:06:16.2841084+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-19T17:06:16.2845654+00:00 xUnit.net INFORMATION         C:\Users\musta\source\repos\FLK_TFOMS.Tests\FlkTests\M0075CheckTargetRegnumDiagCodeTests.cs(69,0): at FLK_TFOMS.TESTS.FlkTests.M0075CheckTargetRegnumDiagCodeTests.Run_WhenSecondRequiredBDiagMissing_ReturnsError()
+2026-04-19T17:06:16.2845777+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+2026-04-19T17:06:16.2845816+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-04-19T17:06:16.2910807+00:00 xUnit.net INFORMATION   Finished:    FLK_TFOMS.TESTS (ID = '6b041c60a5323c8f4122f9126ec86577d04f28f025a39c514e626668fc884b2a')
+2026-04-19T17:06:16.2935693+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-19T17:06:16.2964394+00:00 xUnit.net INFORMATION    FLK_TFOMS.TESTS  Total: 27, Errors: 0, Failed: 1, Skipped: 0, Not Run: 0, Time: 0,452s
