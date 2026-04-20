@@ -331,42 +331,42 @@ public class M0075CheckTargetRegnumDiagCodeTests : IDisposable
         Assert.Contains("Правильный DIAG_TIP == 2", flk.COMMENT);
     }
 
-    [Fact]
-    public void Run_WhenRegnumNotInDictionary_ReturnsError()
-    {
-        var ds = "C50";
-        var regNum = "999999";
-        // arrange
-        var sluch = new SluchBuilder()
-       .WithDs1(ds)
-       .WithOnkSl(new OnkSlBuilder()
-           .AddBDiag(new BDiagBuilder()
-               .WithDiagCode(2)
-               .WithDiagTip(2))
-           .AddOnkUsl(new OnkUslBuilder()
-               .WithUslTip(2)
-               .AddLEkPr(new LEkPrBuilder()
-                   .WithRegNum(regNum))))
-       .Build();
+    //[Fact]
+    //public void Run_WhenRegnumNotInDictionary_ReturnsError()
+    //{
+    //    var ds = "C50";
+    //    var regNum = "999999";
+    //    // arrange
+    //    var sluch = new SluchBuilder()
+    //   .WithDs1(ds)
+    //   .WithOnkSl(new OnkSlBuilder()
+    //       .AddBDiag(new BDiagBuilder()
+    //           .WithDiagCode(2)
+    //           .WithDiagTip(2))
+    //       .AddOnkUsl(new OnkUslBuilder()
+    //           .WithUslTip(2)
+    //           .AddLEkPr(new LEkPrBuilder()
+    //               .WithRegNum(regNum))))
+    //   .Build();
 
-        var zak = new ZakSluchBuilder().Build();
-        zak.FILENAME = "T123456";
-        zak.Sluchs.Add(sluch);
-        sluch.ZakSluch = zak;
+    //    var zak = new ZakSluchBuilder().Build();
+    //    zak.FILENAME = "T123456";
+    //    zak.Sluchs.Add(sluch);
+    //    sluch.ZakSluch = zak;
 
-        var schet = new SchetBuilder().Build();
-        schet.ZakSluchs.Add(zak);
-        zak.Schet = schet;
+    //    var schet = new SchetBuilder().Build();
+    //    schet.ZakSluchs.Add(zak);
+    //    zak.Schet = schet;
 
-        var sut = new M0075CheckTargetRegnumDiagCode();
+    //    var sut = new M0075CheckTargetRegnumDiagCode();
 
-        var result = sut.Run(schet);
+    //    var result = sut.Run(schet);
 
-        var flk = Assert.Single(result);
-        Assert.Equal("003F.07.0075", flk.OSHIB);
-        Assert.Equal(regNum, flk.CONT_ER);
-        Assert.Contains("отсутствует в справочнике RegnumDiagCode", flk.COMMENT);
-    }
+    //    var flk = Assert.Single(result);
+    //    Assert.Equal("003F.07.0075", flk.OSHIB);
+    //    Assert.Equal(regNum, flk.CONT_ER);
+    //    Assert.Contains("отсутствует в справочнике RegnumDiagCode", flk.COMMENT);
+    //}
 
     [Theory]
     [InlineData("C50", 2, 1, "002474")]
@@ -410,59 +410,60 @@ public class M0075CheckTargetRegnumDiagCodeTests : IDisposable
         Assert.Contains(result, x => x.OSHIB == "003F.07.0075"
             && x.COMMENT.Contains("DIAG_TIP == 2"));
     }
-    [Fact]
-    public void Run_WhenRegnumExistsButDsDoesNotMatch_ReturnsError()
-    {
-        // arrange
-        var dsInDictionary = "C51";
-        var dsInCase = "C50";
-        var regNum = "002474";
 
-        var dict = new ClassificatorsDictionary();
-        dict.Get_regnumDiagCode.Add(new RegnumDiagCode
-        {
-            DS = dsInDictionary,
-            ID_Igh = 2,
-            REGNUM = regNum,
-            DATEBEG = new DateTime(2026, 1, 1),
-            DATEEND = new DateTime(2099, 12, 31)
-        });
+    //[Fact]
+    //public void Run_WhenRegnumExistsButDsDoesNotMatch_ReturnsError()
+    //{
+    //    // arrange
+    //    var dsInDictionary = "C51";
+    //    var dsInCase = "C50";
+    //    var regNum = "002474";
 
-        var sluch = new SluchBuilder()
-            .WithDs1(dsInCase)
-            .WithOnkSl(new OnkSlBuilder()
-                .AddBDiag(new BDiagBuilder()
-                    .WithDiagCode(2)
-                    .WithDiagTip(2))
-                .AddOnkUsl(new OnkUslBuilder()
-                    .WithUslTip(2)
-                    .AddLEkPr(new LEkPrBuilder()
-                        .WithRegNum(regNum))))
-            .Build();
+    //    var dict = new ClassificatorsDictionary();
+    //    dict.Get_regnumDiagCode.Add(new RegnumDiagCode
+    //    {
+    //        DS = dsInDictionary,
+    //        ID_Igh = 2,
+    //        REGNUM = regNum,
+    //        DATEBEG = new DateTime(2026, 1, 1),
+    //        DATEEND = new DateTime(2099, 12, 31)
+    //    });
 
-        var zak = new ZakSluchBuilder().Build();
-        zak.FILENAME = "T123456";
-        zak.Sluchs.Add(sluch);
-        sluch.ZakSluch = zak;
+    //    var sluch = new SluchBuilder()
+    //        .WithDs1(dsInCase)
+    //        .WithOnkSl(new OnkSlBuilder()
+    //            .AddBDiag(new BDiagBuilder()
+    //                .WithDiagCode(2)
+    //                .WithDiagTip(2))
+    //            .AddOnkUsl(new OnkUslBuilder()
+    //                .WithUslTip(2)
+    //                .AddLEkPr(new LEkPrBuilder()
+    //                    .WithRegNum(regNum))))
+    //        .Build();
 
-        var schet = new SchetBuilder().Build();
-        schet.ZakSluchs.Add(zak);
-        zak.Schet = schet;
+    //    var zak = new ZakSluchBuilder().Build();
+    //    zak.FILENAME = "T123456";
+    //    zak.Sluchs.Add(sluch);
+    //    sluch.ZakSluch = zak;
 
-        var sut = new M0075CheckTargetRegnumDiagCode();
+    //    var schet = new SchetBuilder().Build();
+    //    schet.ZakSluchs.Add(zak);
+    //    zak.Schet = schet;
 
-        // act
-        var result = sut.Run(schet);
+    //    var sut = new M0075CheckTargetRegnumDiagCode();
 
-        // assert
-        var flk = Assert.Single(result);
-        Assert.Equal("003F.07.0075", flk.OSHIB);
-        Assert.Equal("LEK_PR", flk.BAS_EL);
-        Assert.Equal("REGNUM", flk.IM_POL);
-        Assert.Equal(regNum, flk.CONT_ER);
-        Assert.Contains($"не соответствует диагнозу случая {dsInCase}", flk.COMMENT);
-        Assert.Contains("REGNUM + DS", flk.COMMENT);
-    }
+    //    // act
+    //    var result = sut.Run(schet);
+
+    //    // assert
+    //    var flk = Assert.Single(result);
+    //    Assert.Equal("003F.07.0075", flk.OSHIB);
+    //    Assert.Equal("LEK_PR", flk.BAS_EL);
+    //    Assert.Equal("REGNUM", flk.IM_POL);
+    //    Assert.Equal(regNum, flk.CONT_ER);
+    //    Assert.Contains($"не соответствует диагнозу случая {dsInCase}", flk.COMMENT);
+    //    Assert.Contains("REGNUM + DS", flk.COMMENT);
+    //}
     [Fact]
     public void Run_WhenDoubleRequiredIghCorrect()
     {

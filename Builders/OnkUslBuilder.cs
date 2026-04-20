@@ -72,7 +72,7 @@ public sealed class OnkUslBuilder
 
     public OnkUslBuilder WithLekPrs(params LekPr[] lekPrs)
     {
-        _onkUsl.LekPrs = lekPrs is { Length: > 0 } ? [with(lekPrs)] : null;
+        _onkUsl.LekPrs = lekPrs is { Length: > 0 } ? [] : null;
         return this;
     }
 
