@@ -42,6 +42,13 @@ public sealed class UslBuilder
         return this;
     }
 
+    public UslBuilder WithLpuFfoms(string lpuFfoms)
+    {
+        _usl.LPU_1_FFOMS = lpuFfoms;
+        return this;
+    }
+
+
     public UslBuilder WithDates(DateTime dateIn, DateTime dateOut)
     {
         _usl.DATE_IN = dateIn;

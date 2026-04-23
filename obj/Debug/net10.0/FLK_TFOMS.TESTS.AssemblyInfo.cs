@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FLK_TFOMS.TESTS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d8e44ba81bb38aff8364358f87cb3d013e553c2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d185d36c0293c5ba089c4bfd23d2edbb1b9389e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("FLK_TFOMS.TESTS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FLK_TFOMS.TESTS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
