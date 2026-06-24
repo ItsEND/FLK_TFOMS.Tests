@@ -16,7 +16,12 @@
 */**/obj/Release
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
-
+/bin/Debug
+/obj/Debug
+/bin/Release
+/obj/Release
+/bin/*
+/obj/*
 # Mono auto generated files
 mono_crash.*
 
